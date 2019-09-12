@@ -8,3 +8,8 @@
 * Highlight
 * Typographer
 * Typesetter
+* UserInfo
+* editor.getDoc()
+* FilesystemConfigLoader
+* ConfigLoader
+* referenceLayer
